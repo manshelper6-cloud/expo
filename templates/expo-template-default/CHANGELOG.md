@@ -1,5 +1,16 @@
 # expo-template-default
 
+## 58.0.38
+
+### Patch Changes
+
+- Fix lint and TypeScript errors in newly created default projects. ([#55078](https://github.com/expo/expo/pull/55078) by [@vonovak](https://github.com/vonovak))
+- Updated dependencies. ([#54992](https://github.com/expo/expo/pull/54992), [#54872](https://github.com/expo/expo/pull/54872), [#54936](https://github.com/expo/expo/pull/54936), [#54358](https://github.com/expo/expo/pull/54358), [#54357](https://github.com/expo/expo/pull/54357))
+  - @expo/ui@58.1.1
+  - expo-router@58.0.35
+  - expo-status-bar@58.0.6
+  - expo@58.1.2
+
 ## 58.0.37
 
 ### Patch Changes

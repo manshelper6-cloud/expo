@@ -1,5 +1,11 @@
 # Changelog
 
+## 58.0.26
+
+### Patch Changes
+
+- Override and default-disable Terser's `compress.arrows` when minifying Hermes bundles to prevent Hermes workarounds from being transformed away. ([#55046](https://github.com/expo/expo/pull/55046) by [@kitten](https://github.com/kitten))
+
 ## 58.0.25
 
 ### Patch Changes

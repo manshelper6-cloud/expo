@@ -1,5 +1,15 @@
 # Changelog
 
+## 58.0.35
+
+### Patch Changes
+
+- Correctly resolve `expo-router/_ctx` to its native implementation. ([#54358](https://github.com/expo/expo/pull/54358) by [@hassankhan](https://github.com/hassankhan))
+- Updated dependencies. ([#54434](https://github.com/expo/expo/pull/54434), [#54357](https://github.com/expo/expo/pull/54357))
+  - @expo/log-box@58.0.16
+  - expo-status-bar@58.0.6
+  - @expo/metro-runtime@58.0.19
+
 ## 58.0.34
 
 ### Patch Changes
